@@ -1,9 +1,10 @@
 # Team definition of intelligence
 
-**Placeholder — replace with the agreed team definition.**
+Agent: anything that perceives input from its environment and can affect that environment using actuators.
 
-## Definition (50 words maximum)
+We only define intelligence for agents, as we believe that intelligence is mostly relevant in agents, and that looking for intelligence in non-agents is an edge case that we can let lying for now. 
 
-[Insert the team's agreed definition here.]
-
-**Word count:** [Check the final count.]
+With that said:
+```
+An agent is intelligent with respect to a specified goal if, given its current knowledge, available actions and their expected consequences, it reliably selects actions that effectively serve that goal.
+```
