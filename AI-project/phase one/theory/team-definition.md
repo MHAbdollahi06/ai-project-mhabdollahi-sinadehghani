@@ -6,5 +6,7 @@ We only define intelligence for agents, as we believe that intelligence is mostl
 
 With that said:
 ```
-An agent is intelligent with respect to a specified goal if, given its current knowledge, available actions and their expected consequences, it reliably selects actions that effectively serve that goal.
+1. Humans are intelligence.
+2. An agent is intelligent with respect to a specified goal (Determined by him or Another intelligent agent) if, given its current knowledge, available actions and their expected consequences, it reliably selects actions that effectively serve that goal.
 ```
+As a WFF recursion definite.
