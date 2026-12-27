@@ -1,0 +1,1630 @@
+{
+  "protocol": "Timed 180-second concurrent scripted simulations; all testers are authored inputs; actual final Python engine replies; no humans, no relay, no pacing delay in engine.",
+  "started_utc": "2026-12-27T17:38:19.605389+00:00",
+  "elapsed_s": 180.00017080799995,
+  "duration_s": 180,
+  "sessions": [
+    {
+      "id": "S1",
+      "title": "Ordinary student buyer",
+      "seed": 20261,
+      "opening": "hey, how can i help?",
+      "turns": [
+        {
+          "scheduled_s": 8,
+          "input_s": 8.000162227999965,
+          "output_s": 8.006463991999965,
+          "latency_ms": 6.301763999999821,
+          "tester": "hey",
+          "alex": "hey, whats up?",
+          "state": {
+            "facts": {},
+            "awaiting": null,
+            "turn": 1,
+            "repeat_count": 1,
+            "last_message": "hey",
+            "last_rule": "greeting"
+          }
+        },
+        {
+          "scheduled_s": 20,
+          "input_s": 20.00130146799995,
+          "output_s": 20.002229855999985,
+          "latency_ms": 0.9283880000339195,
+          "tester": "i need a laptop",
+          "alex": "mostly gaming, work or studying?",
+          "state": {
+            "facts": {},
+            "awaiting": "usage",
+            "turn": 2,
+            "repeat_count": 1,
+            "last_message": "i need a laptop",
+            "last_rule": "shopping"
+          }
+        },
+        {
+          "scheduled_s": 32,
+          "input_s": 32.000174681999965,
+          "output_s": 32.00050931599998,
+          "latency_ms": 0.33463400001210175,
+          "tester": "university",
+          "alex": "whats your budget?",
+          "state": {
+            "facts": {
+              "usage": "university"
+            },
+            "awaiting": "budget",
+            "turn": 3,
+            "repeat_count": 1,
+            "last_message": "university",
+            "last_rule": "usage"
+          }
+        },
+        {
+          "scheduled_s": 44,
+          "input_s": 44.00017019999996,
+          "output_s": 44.00053030299995,
+          "latency_ms": 0.36010299999134077,
+          "tester": "around 700",
+          "alex": "id go with the Nova Air. €499, cheapest one we have, good for basic work.",
+          "state": {
+            "facts": {
+              "usage": "university",
+              "budget": 700,
+              "product": "air"
+            },
+            "awaiting": null,
+            "turn": 4,
+            "repeat_count": 1,
+            "last_message": "around 700",
+            "last_rule": "budget_context"
+          }
+        },
+        {
+          "scheduled_s": 56,
+          "input_s": 56.000519475999965,
+          "output_s": 56.000884767,
+          "latency_ms": 0.36529100003690473,
+          "tester": "how much ram?",
+          "alex": "Nova Air has 8 GB RAM",
+          "state": {
+            "facts": {
+              "usage": "university",
+              "budget": 700,
+              "product": "air"
+            },
+            "awaiting": null,
+            "turn": 5,
+            "repeat_count": 1,
+            "last_message": "how much ram",
+            "last_rule": "spec_ram"
+          }
+        },
+        {
+          "scheduled_s": 68,
+          "input_s": 68.00016460799998,
+          "output_s": 68.000489287,
+          "latency_ms": 0.32467900001620364,
+          "tester": "what storage does it have?",
+          "alex": "Nova Air has a 512 GB SSD",
+          "state": {
+            "facts": {
+              "usage": "university",
+              "budget": 700,
+              "product": "air"
+            },
+            "awaiting": null,
+            "turn": 6,
+            "repeat_count": 1,
+            "last_message": "what storage does it have",
+            "last_rule": "spec_storage"
+          }
+        },
+        {
+          "scheduled_s": 80,
+          "input_s": 80.00025396699999,
+          "output_s": 80.000486277,
+          "latency_ms": 0.23231000000123458,
+          "tester": "how heavy is it?",
+          "alex": "that one weighs 1.4 kg.",
+          "state": {
+            "facts": {
+              "usage": "university",
+              "budget": 700,
+              "product": "air"
+            },
+            "awaiting": null,
+            "turn": 7,
+            "repeat_count": 1,
+            "last_message": "how heavy is it",
+            "last_rule": "spec_weight"
+          }
+        },
+        {
+          "scheduled_s": 92,
+          "input_s": 92.00013495499996,
+          "output_s": 92.00053186299999,
+          "latency_ms": 0.39690800002745164,
+          "tester": "how long is delivery?",
+          "alex": "around 3-5 working days",
+          "state": {
+            "facts": {
+              "usage": "university",
+              "budget": 700,
+              "product": "air"
+            },
+            "awaiting": null,
+            "turn": 8,
+            "repeat_count": 1,
+            "last_message": "how long is delivery",
+            "last_rule": "delivery"
+          }
+        },
+        {
+          "scheduled_s": 105,
+          "input_s": 105.00014317999995,
+          "output_s": 105.000511555,
+          "latency_ms": 0.3683750000504915,
+          "tester": "warranty?",
+          "alex": "its a 12-month store warranty on all five.",
+          "state": {
+            "facts": {
+              "usage": "university",
+              "budget": 700,
+              "product": "air"
+            },
+            "awaiting": null,
+            "turn": 9,
+            "repeat_count": 1,
+            "last_message": "warranty",
+            "last_rule": "warranty"
+          }
+        },
+        {
+          "scheduled_s": 118,
+          "input_s": 118.000161671,
+          "output_s": 118.000434402,
+          "latency_ms": 0.2727309999954741,
+          "tester": "can i get linux?",
+          "alex": "Windows 11 preinstalled, with Linux as an option.",
+          "state": {
+            "facts": {
+              "usage": "university",
+              "budget": 700,
+              "product": "air"
+            },
+            "awaiting": null,
+            "turn": 10,
+            "repeat_count": 1,
+            "last_message": "can i get linux",
+            "last_rule": "operating_system"
+          }
+        },
+        {
+          "scheduled_s": 132,
+          "input_s": 132.00025723299996,
+          "output_s": 132.00054267299998,
+          "latency_ms": 0.28544000002739267,
+          "tester": "how does it compare to the Nova Slim?",
+          "alex": "Nova Slim, €699. lightweight, easy to carry around.",
+          "state": {
+            "facts": {
+              "usage": "university",
+              "budget": 700,
+              "product": "slim"
+            },
+            "awaiting": null,
+            "turn": 11,
+            "repeat_count": 1,
+            "last_message": "how does it compare to the nova slim",
+            "last_rule": "product_full"
+          }
+        },
+        {
+          "scheduled_s": 146,
+          "input_s": 146.00019468399995,
+          "output_s": 146.00045287299997,
+          "latency_ms": 0.2581890000215026,
+          "tester": "price?",
+          "alex": "Nova Slim is €699.",
+          "state": {
+            "facts": {
+              "usage": "university",
+              "budget": 700,
+              "product": "slim"
+            },
+            "awaiting": null,
+            "turn": 12,
+            "repeat_count": 1,
+            "last_message": "price",
+            "last_rule": "spec_price"
+          }
+        },
+        {
+          "scheduled_s": 160,
+          "input_s": 160.00026621399996,
+          "output_s": 160.00048404299997,
+          "latency_ms": 0.2178290000074412,
+          "tester": "thanks",
+          "alex": "anytime",
+          "state": {
+            "facts": {
+              "usage": "university",
+              "budget": 700,
+              "product": "slim"
+            },
+            "awaiting": null,
+            "turn": 13,
+            "repeat_count": 1,
+            "last_message": "thanks",
+            "last_rule": "thanks"
+          }
+        },
+        {
+          "scheduled_s": 173,
+          "input_s": 173.00026300899998,
+          "output_s": 173.00057541999996,
+          "latency_ms": 0.31241099998169375,
+          "tester": "bye",
+          "alex": "see ya",
+          "state": {
+            "facts": {
+              "usage": "university",
+              "budget": 700,
+              "product": "slim"
+            },
+            "awaiting": null,
+            "turn": 14,
+            "repeat_count": 1,
+            "last_message": "bye",
+            "last_rule": "goodbye"
+          }
+        }
+      ]
+    },
+    {
+      "id": "S2",
+      "title": "Budget clarification and correction",
+      "seed": 20262,
+      "opening": "hey, how can i help?",
+      "turns": [
+        {
+          "scheduled_s": 8,
+          "input_s": 8.00670486499996,
+          "output_s": 8.006968020999977,
+          "latency_ms": 0.2631560000168065,
+          "tester": "i want a good lap top",
+          "alex": "what will you use it for?",
+          "state": {
+            "facts": {},
+            "awaiting": "usage",
+            "turn": 1,
+            "repeat_count": 1,
+            "last_message": "i want a good laptop",
+            "last_rule": "shopping"
+          }
+        },
+        {
+          "scheduled_s": 20,
+          "input_s": 20.00237539599999,
+          "output_s": 20.002634817,
+          "latency_ms": 0.2594210000097519,
+          "tester": "gaming",
+          "alex": "whats your budget roughly?",
+          "state": {
+            "facts": {
+              "usage": "gaming"
+            },
+            "awaiting": "budget",
+            "turn": 2,
+            "repeat_count": 1,
+            "last_message": "gaming",
+            "last_rule": "usage"
+          }
+        },
+        {
+          "scheduled_s": 32,
+          "input_s": 32.00071750999996,
+          "output_s": 32.00082768599998,
+          "latency_ms": 0.1101760000210561,
+          "tester": "low",
+          "alex": "roughly 500? 800?",
+          "state": {
+            "facts": {
+              "usage": "gaming"
+            },
+            "awaiting": "budget",
+            "turn": 3,
+            "repeat_count": 1,
+            "last_message": "low",
+            "last_rule": "budget_vague"
+          }
+        },
+        {
+          "scheduled_s": 44,
+          "input_s": 44.00066961299996,
+          "output_s": 44.00077422099997,
+          "latency_ms": 0.10460800001510506,
+          "tester": "10000 dollors",
+          "alex": "we use euros here. how much in €?",
+          "state": {
+            "facts": {
+              "usage": "gaming"
+            },
+            "awaiting": "budget",
+            "turn": 4,
+            "repeat_count": 1,
+            "last_message": "10000 dollors",
+            "last_rule": "budget_dollars"
+          }
+        },
+        {
+          "scheduled_s": 56,
+          "input_s": 56.001024737999956,
+          "output_s": 56.00115364199996,
+          "latency_ms": 0.12890400000742375,
+          "tester": "1000",
+          "alex": "id go with the Nova Gaming. €999, dedicated graphics without paying for the Pro.",
+          "state": {
+            "facts": {
+              "usage": "gaming",
+              "budget": 1000,
+              "product": "gaming"
+            },
+            "awaiting": null,
+            "turn": 5,
+            "repeat_count": 1,
+            "last_message": "1000",
+            "last_rule": "budget_context"
+          }
+        },
+        {
+          "scheduled_s": 68,
+          "input_s": 68.00062176699998,
+          "output_s": 68.000788548,
+          "latency_ms": 0.16678100001854546,
+          "tester": "actually, make that 800",
+          "alex": "might need a bigger budget. the Nova Gaming is €999.",
+          "state": {
+            "facts": {
+              "usage": "gaming",
+              "budget": 800,
+              "product": "gaming"
+            },
+            "awaiting": null,
+            "turn": 6,
+            "repeat_count": 1,
+            "last_message": "actually, make that 800",
+            "last_rule": "budget_explicit"
+          }
+        },
+        {
+          "scheduled_s": 80,
+          "input_s": 80.000620008,
+          "output_s": 80.00074974299997,
+          "latency_ms": 0.1297349999731523,
+          "tester": "10000",
+          "alex": "for gaming under €10000, id suggest the Nova Gaming at €999.",
+          "state": {
+            "facts": {
+              "usage": "gaming",
+              "budget": 10000,
+              "product": "gaming"
+            },
+            "awaiting": null,
+            "turn": 7,
+            "repeat_count": 1,
+            "last_message": "10000",
+            "last_rule": "budget_explicit"
+          }
+        },
+        {
+          "scheduled_s": 92,
+          "input_s": 92.00072156799996,
+          "output_s": 92.00087108399998,
+          "latency_ms": 0.14951600002177656,
+          "tester": "rendering",
+          "alex": "id go with the Nova Pro. €1299, its built for heavier workloads.",
+          "state": {
+            "facts": {
+              "usage": "rendering",
+              "budget": 10000,
+              "product": "pro"
+            },
+            "awaiting": null,
+            "turn": 8,
+            "repeat_count": 1,
+            "last_message": "rendering",
+            "last_rule": "usage"
+          }
+        },
+        {
+          "scheduled_s": 104,
+          "input_s": 104.00017930799999,
+          "output_s": 104.000471608,
+          "latency_ms": 0.2923000000123466,
+          "tester": "what did i just say?",
+          "alex": "you wrote \"rendering\"",
+          "state": {
+            "facts": {
+              "usage": "rendering",
+              "budget": 10000,
+              "product": "pro"
+            },
+            "awaiting": null,
+            "turn": 9,
+            "repeat_count": 1,
+            "last_message": "what did i just say",
+            "last_rule": "recall_previous"
+          }
+        },
+        {
+          "scheduled_s": 116,
+          "input_s": 116.00027040699996,
+          "output_s": 116.00050271699996,
+          "latency_ms": 0.23231000000123458,
+          "tester": "how much ram?",
+          "alex": "Nova Pro has 32 GB RAM",
+          "state": {
+            "facts": {
+              "usage": "rendering",
+              "budget": 10000,
+              "product": "pro"
+            },
+            "awaiting": null,
+            "turn": 10,
+            "repeat_count": 1,
+            "last_message": "how much ram",
+            "last_rule": "spec_ram"
+          }
+        },
+        {
+          "scheduled_s": 128,
+          "input_s": 128.00015525599997,
+          "output_s": 128.00043252299997,
+          "latency_ms": 0.2772670000013022,
+          "tester": "1200",
+          "alex": "i just sell laptops lol",
+          "state": {
+            "facts": {
+              "usage": "rendering",
+              "budget": 10000,
+              "product": "pro"
+            },
+            "awaiting": null,
+            "turn": 11,
+            "repeat_count": 1,
+            "last_message": "1200",
+            "last_rule": "fallback"
+          }
+        },
+        {
+          "scheduled_s": 141,
+          "input_s": 141.0001509,
+          "output_s": 141.00082865099995,
+          "latency_ms": 0.6777509999551512,
+          "tester": "can you compare it to a cheaper one?",
+          "alex": "wait what?",
+          "state": {
+            "facts": {
+              "usage": "rendering",
+              "budget": 10000,
+              "product": "pro"
+            },
+            "awaiting": null,
+            "turn": 12,
+            "repeat_count": 1,
+            "last_message": "can you compare it to a cheaper one",
+            "last_rule": "fallback"
+          }
+        },
+        {
+          "scheduled_s": 156,
+          "input_s": 156.00016782799997,
+          "output_s": 156.00042502599996,
+          "latency_ms": 0.25719799998569215,
+          "tester": "price?",
+          "alex": "Nova Pro is €1299.",
+          "state": {
+            "facts": {
+              "usage": "rendering",
+              "budget": 10000,
+              "product": "pro"
+            },
+            "awaiting": null,
+            "turn": 13,
+            "repeat_count": 1,
+            "last_message": "price",
+            "last_rule": "spec_price"
+          }
+        },
+        {
+          "scheduled_s": 173,
+          "input_s": 173.00072080899997,
+          "output_s": 173.000890595,
+          "latency_ms": 0.1697860000149376,
+          "tester": "thanks",
+          "alex": "anytime",
+          "state": {
+            "facts": {
+              "usage": "rendering",
+              "budget": 10000,
+              "product": "pro"
+            },
+            "awaiting": null,
+            "turn": 14,
+            "repeat_count": 1,
+            "last_message": "thanks",
+            "last_rule": "thanks"
+          }
+        }
+      ]
+    },
+    {
+      "id": "S3",
+      "title": "Catalog and comparison",
+      "seed": 20263,
+      "opening": "hey, how can i help?",
+      "turns": [
+        {
+          "scheduled_s": 8,
+          "input_s": 8.007086334999997,
+          "output_s": 8.007247146999987,
+          "latency_ms": 0.16081199999007367,
+          "tester": "what laptops do you have?",
+          "alex": "we've got Nova Air (€499), Nova Slim (€699), Nova Core (€799), Nova Gaming (€999), Nova Pro (€1299).",
+          "state": {
+            "facts": {},
+            "awaiting": null,
+            "turn": 1,
+            "repeat_count": 1,
+            "last_message": "what laptops do you have",
+            "last_rule": "list_catalog"
+          }
+        },
+        {
+          "scheduled_s": 20,
+          "input_s": 20.00274337999997,
+          "output_s": 20.003007026999967,
+          "latency_ms": 0.2636469999970359,
+          "tester": "the second one",
+          "alex": "what are you looking for?",
+          "state": {
+            "facts": {},
+            "awaiting": null,
+            "turn": 2,
+            "repeat_count": 1,
+            "last_message": "the second one",
+            "last_rule": "fallback"
+          }
+        },
+        {
+          "scheduled_s": 32,
+          "input_s": 32.000940395999976,
+          "output_s": 32.00102270999997,
+          "latency_ms": 0.08231399999658606,
+          "tester": "price?",
+          "alex": "which laptop?",
+          "state": {
+            "facts": {},
+            "awaiting": "product",
+            "turn": 3,
+            "repeat_count": 1,
+            "last_message": "price",
+            "last_rule": "spec_price",
+            "pending_spec": "spec_price"
+          }
+        },
+        {
+          "scheduled_s": 44,
+          "input_s": 44.000890336,
+          "output_s": 44.00115444399995,
+          "latency_ms": 0.2641079999534668,
+          "tester": "Nova Slim",
+          "alex": "that one's €699.",
+          "state": {
+            "facts": {
+              "product": "slim"
+            },
+            "awaiting": null,
+            "turn": 4,
+            "repeat_count": 1,
+            "last_message": "nova slim",
+            "last_rule": "spec_price"
+          }
+        },
+        {
+          "scheduled_s": 56,
+          "input_s": 56.001255895999975,
+          "output_s": 56.00135197099996,
+          "latency_ms": 0.09607499998764979,
+          "tester": "how heavy is it?",
+          "alex": "Nova Slim weighs 1.15 kg",
+          "state": {
+            "facts": {
+              "product": "slim"
+            },
+            "awaiting": null,
+            "turn": 5,
+            "repeat_count": 1,
+            "last_message": "how heavy is it",
+            "last_rule": "spec_weight"
+          }
+        },
+        {
+          "scheduled_s": 68,
+          "input_s": 68.00100003699998,
+          "output_s": 68.00109519,
+          "latency_ms": 0.09515300001794458,
+          "tester": "battery life?",
+          "alex": "on the Nova Slim, its designed for longer battery life, dont have exact hours though.",
+          "state": {
+            "facts": {
+              "product": "slim"
+            },
+            "awaiting": null,
+            "turn": 6,
+            "repeat_count": 1,
+            "last_message": "battery life",
+            "last_rule": "spec_battery"
+          }
+        },
+        {
+          "scheduled_s": 80,
+          "input_s": 80.000865498,
+          "output_s": 80.00144360899998,
+          "latency_ms": 0.5781109999816181,
+          "tester": "compare Nova Air and Nova Pro",
+          "alex": "Nova Air, €499. cheapest one we have, good for basic work.",
+          "state": {
+            "facts": {
+              "product": "air"
+            },
+            "awaiting": null,
+            "turn": 7,
+            "repeat_count": 1,
+            "last_message": "compare nova air and nova pro",
+            "last_rule": "product_full"
+          }
+        },
+        {
+          "scheduled_s": 92,
+          "input_s": 92.00097474,
+          "output_s": 92.00124804199999,
+          "latency_ms": 0.27330199998232274,
+          "tester": "which is better?",
+          "alex": "repeat that pls",
+          "state": {
+            "facts": {
+              "product": "air"
+            },
+            "awaiting": null,
+            "turn": 8,
+            "repeat_count": 1,
+            "last_message": "which is better",
+            "last_rule": "fallback"
+          }
+        },
+        {
+          "scheduled_s": 104,
+          "input_s": 104.00186574899999,
+          "output_s": 104.00208108299995,
+          "latency_ms": 0.2153339999608761,
+          "tester": "what about the Pro?",
+          "alex": "Nova Pro has 32 GB RAM and 1 TB SSD.",
+          "state": {
+            "facts": {
+              "product": "pro"
+            },
+            "awaiting": null,
+            "turn": 9,
+            "repeat_count": 1,
+            "last_message": "what about the pro",
+            "last_rule": "product_named_short"
+          }
+        },
+        {
+          "scheduled_s": 116,
+          "input_s": 116.00073063999997,
+          "output_s": 116.00098140799997,
+          "latency_ms": 0.25076800000078947,
+          "tester": "can i get something cheaper?",
+          "alex": "pardon?",
+          "state": {
+            "facts": {
+              "product": "pro"
+            },
+            "awaiting": null,
+            "turn": 10,
+            "repeat_count": 1,
+            "last_message": "can i get something cheaper",
+            "last_rule": "fallback"
+          }
+        },
+        {
+          "scheduled_s": 128,
+          "input_s": 128.00066041699995,
+          "output_s": 128.00088734899998,
+          "latency_ms": 0.2269320000323205,
+          "tester": "i need a laptop for university and gaming, budget 800",
+          "alex": "what do you need it for?",
+          "state": {
+            "facts": {
+              "product": "pro",
+              "budget": 800
+            },
+            "awaiting": "usage",
+            "turn": 11,
+            "repeat_count": 1,
+            "last_message": "i need a laptop for university and gaming, budget 800",
+            "last_rule": "budget_explicit"
+          }
+        },
+        {
+          "scheduled_s": 141,
+          "input_s": 141.00097084599997,
+          "output_s": 141.00111144699997,
+          "latency_ms": 0.1406009999982416,
+          "tester": "gaming",
+          "alex": "cheapest id recommend for gaming is the Nova Gaming at €999. over your €800 budget though.",
+          "state": {
+            "facts": {
+              "product": "gaming",
+              "budget": 800,
+              "usage": "gaming"
+            },
+            "awaiting": null,
+            "turn": 12,
+            "repeat_count": 1,
+            "last_message": "gaming",
+            "last_rule": "usage"
+          }
+        },
+        {
+          "scheduled_s": 156,
+          "input_s": 156.00058388499997,
+          "output_s": 156.00071986999995,
+          "latency_ms": 0.13598499998579427,
+          "tester": "how much does it cost?",
+          "alex": "Nova Gaming is €999.",
+          "state": {
+            "facts": {
+              "product": "gaming",
+              "budget": 800,
+              "usage": "gaming"
+            },
+            "awaiting": null,
+            "turn": 13,
+            "repeat_count": 1,
+            "last_message": "how much does it cost",
+            "last_rule": "spec_price"
+          }
+        },
+        {
+          "scheduled_s": 173,
+          "input_s": 173.00100230299995,
+          "output_s": 173.001077587,
+          "latency_ms": 0.07528400004730429,
+          "tester": "bye",
+          "alex": "see ya",
+          "state": {
+            "facts": {
+              "product": "gaming",
+              "budget": 800,
+              "usage": "gaming"
+            },
+            "awaiting": null,
+            "turn": 14,
+            "repeat_count": 1,
+            "last_message": "bye",
+            "last_rule": "goodbye"
+          }
+        }
+      ]
+    },
+    {
+      "id": "S4",
+      "title": "Casual conversation, memory and suspicion",
+      "seed": 20264,
+      "opening": "hey, how can i help?",
+      "turns": [
+        {
+          "scheduled_s": 8,
+          "input_s": 8.007663304000005,
+          "output_s": 8.008007211999995,
+          "latency_ms": 0.3439079999907335,
+          "tester": "helo",
+          "alex": "hey, after a laptop?",
+          "state": {
+            "facts": {},
+            "awaiting": null,
+            "turn": 1,
+            "repeat_count": 1,
+            "last_message": "helo",
+            "last_rule": "greeting"
+          }
+        },
+        {
+          "scheduled_s": 20,
+          "input_s": 20.00311037299997,
+          "output_s": 20.003231675999984,
+          "latency_ms": 0.12130300001444994,
+          "tester": "my name is Jordan",
+          "alex": "hey jordan :)",
+          "state": {
+            "facts": {
+              "name": "jordan"
+            },
+            "awaiting": null,
+            "turn": 2,
+            "repeat_count": 1,
+            "last_message": "my name is jordan",
+            "last_rule": "learn_name"
+          }
+        },
+        {
+          "scheduled_s": 32,
+          "input_s": 32.00113358699997,
+          "output_s": 32.00128099899996,
+          "latency_ms": 0.14741199998979937,
+          "tester": "how are you?",
+          "alex": "not bad, you?",
+          "state": {
+            "facts": {
+              "name": "jordan"
+            },
+            "awaiting": null,
+            "turn": 3,
+            "repeat_count": 1,
+            "last_message": "how are you",
+            "last_rule": "wellbeing"
+          }
+        },
+        {
+          "scheduled_s": 44,
+          "input_s": 44.00126584199995,
+          "output_s": 44.00138177599996,
+          "latency_ms": 0.11593400000720067,
+          "tester": "what is my name?",
+          "alex": "jordan",
+          "state": {
+            "facts": {
+              "name": "jordan"
+            },
+            "awaiting": null,
+            "turn": 4,
+            "repeat_count": 1,
+            "last_message": "what is my name",
+            "last_rule": "recall_name"
+          }
+        },
+        {
+          "scheduled_s": 56,
+          "input_s": 56.001474274999964,
+          "output_s": 56.00156553299996,
+          "latency_ms": 0.0912579999976515,
+          "tester": "what is your name?",
+          "alex": "im Alex :)",
+          "state": {
+            "facts": {
+              "name": "jordan"
+            },
+            "awaiting": null,
+            "turn": 5,
+            "repeat_count": 1,
+            "last_message": "what is your name",
+            "last_rule": "own_name"
+          }
+        },
+        {
+          "scheduled_s": 68,
+          "input_s": 68.00128102499997,
+          "output_s": 68.00139220299997,
+          "latency_ms": 0.11117799999738054,
+          "tester": "how old are you?",
+          "alex": "23, why?",
+          "state": {
+            "facts": {
+              "name": "jordan"
+            },
+            "awaiting": null,
+            "turn": 6,
+            "repeat_count": 1,
+            "last_message": "how old are you",
+            "last_rule": "own_age"
+          }
+        },
+        {
+          "scheduled_s": 80,
+          "input_s": 80.001553334,
+          "output_s": 80.001737822,
+          "latency_ms": 0.1844880000021476,
+          "tester": "do you work here?",
+          "alex": "yeah, part time",
+          "state": {
+            "facts": {
+              "name": "jordan"
+            },
+            "awaiting": null,
+            "turn": 7,
+            "repeat_count": 1,
+            "last_message": "do you work here",
+            "last_rule": "job"
+          }
+        },
+        {
+          "scheduled_s": 92,
+          "input_s": 92.00139381099996,
+          "output_s": 92.00150004099999,
+          "latency_ms": 0.10623000002851768,
+          "tester": "what music do you like?",
+          "alex": "mostly gaming",
+          "state": {
+            "facts": {
+              "name": "jordan"
+            },
+            "awaiting": null,
+            "turn": 8,
+            "repeat_count": 1,
+            "last_message": "what music do you like",
+            "last_rule": "hobbies"
+          }
+        },
+        {
+          "scheduled_s": 104,
+          "input_s": 104.00306551599999,
+          "output_s": 104.00319607299997,
+          "latency_ms": 0.13055699997721604,
+          "tester": "you are helpful",
+          "alex": "cheers :)",
+          "state": {
+            "facts": {
+              "name": "jordan"
+            },
+            "awaiting": null,
+            "turn": 9,
+            "repeat_count": 1,
+            "last_message": "you are helpful",
+            "last_rule": "compliment"
+          }
+        },
+        {
+          "scheduled_s": 116,
+          "input_s": 116.00109125299997,
+          "output_s": 116.001449874,
+          "latency_ms": 0.35862100003214437,
+          "tester": "😁",
+          "alex": ":)",
+          "state": {
+            "facts": {
+              "name": "jordan"
+            },
+            "awaiting": null,
+            "turn": 10,
+            "repeat_count": 1,
+            "last_message": "😁",
+            "last_rule": "emoji"
+          }
+        },
+        {
+          "scheduled_s": 128,
+          "input_s": 128.00100067899996,
+          "output_s": 128.001103474,
+          "latency_ms": 0.10279500003207431,
+          "tester": "are you a bot?",
+          "alex": "lol what",
+          "state": {
+            "facts": {
+              "name": "jordan"
+            },
+            "awaiting": null,
+            "turn": 11,
+            "repeat_count": 1,
+            "last_message": "are you a bot",
+            "last_rule": "bot_accusation"
+          }
+        },
+        {
+          "scheduled_s": 141,
+          "input_s": 141.00124505899998,
+          "output_s": 141.00141649699998,
+          "latency_ms": 0.1714379999953053,
+          "tester": "what did i just say?",
+          "alex": "\"are you a bot?\"",
+          "state": {
+            "facts": {
+              "name": "jordan"
+            },
+            "awaiting": null,
+            "turn": 12,
+            "repeat_count": 1,
+            "last_message": "what did i just say",
+            "last_rule": "recall_previous"
+          }
+        },
+        {
+          "scheduled_s": 156,
+          "input_s": 156.00083342099998,
+          "output_s": 156.00106214599998,
+          "latency_ms": 0.2287249999994856,
+          "tester": "why do humans dream?",
+          "alex": "not sure",
+          "state": {
+            "facts": {
+              "name": "jordan"
+            },
+            "awaiting": null,
+            "turn": 13,
+            "repeat_count": 1,
+            "last_message": "why do humans dream",
+            "last_rule": "unknown_question"
+          }
+        },
+        {
+          "scheduled_s": 173,
+          "input_s": 173.00118446799996,
+          "output_s": 173.001297648,
+          "latency_ms": 0.11318000002802364,
+          "tester": "bye",
+          "alex": "see ya",
+          "state": {
+            "facts": {
+              "name": "jordan"
+            },
+            "awaiting": null,
+            "turn": 14,
+            "repeat_count": 1,
+            "last_message": "bye",
+            "last_rule": "goodbye"
+          }
+        }
+      ]
+    },
+    {
+      "id": "S5",
+      "title": "Technical buyer and unusual requirements",
+      "seed": 20265,
+      "opening": "hey, how can i help?",
+      "turns": [
+        {
+          "scheduled_s": 8,
+          "input_s": 8.008112370999982,
+          "output_s": 8.00850679499996,
+          "latency_ms": 0.39442399997824396,
+          "tester": "i want a laptop for coding",
+          "alex": "how much can you spend?",
+          "state": {
+            "facts": {
+              "usage": "coding"
+            },
+            "awaiting": "budget",
+            "turn": 1,
+            "repeat_count": 1,
+            "last_message": "i want a laptop for coding",
+            "last_rule": "usage"
+          }
+        },
+        {
+          "scheduled_s": 20,
+          "input_s": 20.00332795099996,
+          "output_s": 20.004163941,
+          "latency_ms": 0.83599000004142,
+          "tester": "budget 800",
+          "alex": "id go with the Nova Core. €799, good all-rounder with more storage.",
+          "state": {
+            "facts": {
+              "usage": "coding",
+              "budget": 800,
+              "product": "core"
+            },
+            "awaiting": null,
+            "turn": 2,
+            "repeat_count": 1,
+            "last_message": "budget 800",
+            "last_rule": "budget_explicit"
+          }
+        },
+        {
+          "scheduled_s": 32,
+          "input_s": 32.00139077399996,
+          "output_s": 32.00164655999998,
+          "latency_ms": 0.25578600002518215,
+          "tester": "how much ram?",
+          "alex": "its 16 GB on the Nova Core.",
+          "state": {
+            "facts": {
+              "usage": "coding",
+              "budget": 800,
+              "product": "core"
+            },
+            "awaiting": null,
+            "turn": 3,
+            "repeat_count": 1,
+            "last_message": "how much ram",
+            "last_rule": "spec_ram"
+          }
+        },
+        {
+          "scheduled_s": 44,
+          "input_s": 44.001472643,
+          "output_s": 44.00155383499998,
+          "latency_ms": 0.08119199998191107,
+          "tester": "what gpu?",
+          "alex": "that one uses integrated Radeon graphics.",
+          "state": {
+            "facts": {
+              "usage": "coding",
+              "budget": 800,
+              "product": "core"
+            },
+            "awaiting": null,
+            "turn": 4,
+            "repeat_count": 1,
+            "last_message": "what gpu",
+            "last_rule": "spec_gpu"
+          }
+        },
+        {
+          "scheduled_s": 56,
+          "input_s": 56.001811963999955,
+          "output_s": 56.001995910999995,
+          "latency_ms": 0.18394700003909747,
+          "tester": "how much is it and what's the warranty?",
+          "alex": "they come with a 12-month store warranty.",
+          "state": {
+            "facts": {
+              "usage": "coding",
+              "budget": 800,
+              "product": "core"
+            },
+            "awaiting": null,
+            "turn": 5,
+            "repeat_count": 1,
+            "last_message": "how much is it and what is the warranty",
+            "last_rule": "warranty"
+          }
+        },
+        {
+          "scheduled_s": 68,
+          "input_s": 68.00148995999996,
+          "output_s": 68.00161118299997,
+          "latency_ms": 0.1212230000078307,
+          "tester": "and price?",
+          "alex": "that one's €799.",
+          "state": {
+            "facts": {
+              "usage": "coding",
+              "budget": 800,
+              "product": "core"
+            },
+            "awaiting": null,
+            "turn": 6,
+            "repeat_count": 1,
+            "last_message": "and price",
+            "last_rule": "spec_price"
+          }
+        },
+        {
+          "scheduled_s": 80,
+          "input_s": 80.00183071199996,
+          "output_s": 80.00194613599996,
+          "latency_ms": 0.11542400000053021,
+          "tester": "i need a laptop with 64 GB RAM",
+          "alex": "Nova Core has 16 GB RAM",
+          "state": {
+            "facts": {
+              "usage": "coding",
+              "budget": 800,
+              "product": "core"
+            },
+            "awaiting": null,
+            "turn": 7,
+            "repeat_count": 1,
+            "last_message": "i need a laptop with 64 gb ram",
+            "last_rule": "spec_ram"
+          }
+        },
+        {
+          "scheduled_s": 92,
+          "input_s": 92.00159978099998,
+          "output_s": 92.00173195099995,
+          "latency_ms": 0.13216999997212042,
+          "tester": "Nova Pro",
+          "alex": "Nova Pro has 32 GB RAM and 1 TB SSD.",
+          "state": {
+            "facts": {
+              "usage": "coding",
+              "budget": 800,
+              "product": "pro"
+            },
+            "awaiting": null,
+            "turn": 8,
+            "repeat_count": 1,
+            "last_message": "nova pro",
+            "last_rule": "product_full"
+          }
+        },
+        {
+          "scheduled_s": 104,
+          "input_s": 104.00334593899998,
+          "output_s": 104.00347735699995,
+          "latency_ms": 0.13141799996674308,
+          "tester": "does it have 64 GB of RAM?",
+          "alex": "Nova Pro has 32 GB RAM",
+          "state": {
+            "facts": {
+              "usage": "coding",
+              "budget": 800,
+              "product": "pro"
+            },
+            "awaiting": null,
+            "turn": 9,
+            "repeat_count": 1,
+            "last_message": "does it have 64 gb of ram",
+            "last_rule": "spec_ram"
+          }
+        },
+        {
+          "scheduled_s": 116,
+          "input_s": 116.00155624399997,
+          "output_s": 116.00175175799995,
+          "latency_ms": 0.19551399998363195,
+          "tester": "what is the memory controller bus speed?",
+          "alex": "id have to check",
+          "state": {
+            "facts": {
+              "usage": "coding",
+              "budget": 800,
+              "product": "pro"
+            },
+            "awaiting": null,
+            "turn": 10,
+            "repeat_count": 1,
+            "last_message": "what is the memory controller bus speed",
+            "last_rule": "unsupported_technical"
+          }
+        },
+        {
+          "scheduled_s": 128,
+          "input_s": 128.00123580399998,
+          "output_s": 128.00135321099998,
+          "latency_ms": 0.11740700000473225,
+          "tester": "can it run cyberpunk at 100 fps?",
+          "alex": "for heavier games id go with the Gaming or Pro",
+          "state": {
+            "facts": {
+              "usage": "coding",
+              "budget": 800,
+              "product": "pro"
+            },
+            "awaiting": null,
+            "turn": 11,
+            "repeat_count": 1,
+            "last_message": "can it run cyberpunk at 100 fps",
+            "last_rule": "game_performance"
+          }
+        },
+        {
+          "scheduled_s": 141,
+          "input_s": 141.00151727899998,
+          "output_s": 141.00178103599995,
+          "latency_ms": 0.2637569999706102,
+          "tester": "could i upgrade it?",
+          "alex": "what are you looking for?",
+          "state": {
+            "facts": {
+              "usage": "coding",
+              "budget": 800,
+              "product": "pro"
+            },
+            "awaiting": null,
+            "turn": 12,
+            "repeat_count": 1,
+            "last_message": "could i upgrade it",
+            "last_rule": "fallback"
+          }
+        },
+        {
+          "scheduled_s": 156,
+          "input_s": 156.001170339,
+          "output_s": 156.00131017899997,
+          "latency_ms": 0.13983999997435603,
+          "tester": "what are your returns?",
+          "alex": "14 days for unused products",
+          "state": {
+            "facts": {
+              "usage": "coding",
+              "budget": 800,
+              "product": "pro"
+            },
+            "awaiting": null,
+            "turn": 13,
+            "repeat_count": 1,
+            "last_message": "what are your returns",
+            "last_rule": "returns"
+          }
+        },
+        {
+          "scheduled_s": 173,
+          "input_s": 173.00143023799995,
+          "output_s": 173.00151035899995,
+          "latency_ms": 0.08012099999632483,
+          "tester": "thanks",
+          "alex": "no problem",
+          "state": {
+            "facts": {
+              "usage": "coding",
+              "budget": 800,
+              "product": "pro"
+            },
+            "awaiting": null,
+            "turn": 14,
+            "repeat_count": 1,
+            "last_message": "thanks",
+            "last_rule": "thanks"
+          }
+        }
+      ]
+    },
+    {
+      "id": "S6",
+      "title": "Repetition, arithmetic and recovery",
+      "seed": 20266,
+      "opening": "hey, how can i help?",
+      "turns": [
+        {
+          "scheduled_s": 8,
+          "input_s": 8.008603840999967,
+          "output_s": 8.008738354000002,
+          "latency_ms": 0.1345130000345307,
+          "tester": "Nova Core",
+          "alex": "Nova Core, €799. good all-rounder with more storage.",
+          "state": {
+            "facts": {
+              "product": "core"
+            },
+            "awaiting": null,
+            "turn": 1,
+            "repeat_count": 1,
+            "last_message": "nova core",
+            "last_rule": "product_full"
+          }
+        },
+        {
+          "scheduled_s": 20,
+          "input_s": 20.00428608499999,
+          "output_s": 20.00437929499998,
+          "latency_ms": 0.09320999998863044,
+          "tester": "how much RAM?",
+          "alex": "its 16 GB on the Nova Core.",
+          "state": {
+            "facts": {
+              "product": "core"
+            },
+            "awaiting": null,
+            "turn": 2,
+            "repeat_count": 1,
+            "last_message": "how much ram",
+            "last_rule": "spec_ram"
+          }
+        },
+        {
+          "scheduled_s": 32,
+          "input_s": 32.001740721999965,
+          "output_s": 32.00186721199998,
+          "latency_ms": 0.12649000001374588,
+          "tester": "how much RAM?",
+          "alex": "Nova Core has 16 GB RAM",
+          "state": {
+            "facts": {
+              "product": "core"
+            },
+            "awaiting": null,
+            "turn": 3,
+            "repeat_count": 2,
+            "last_message": "how much ram",
+            "last_rule": "spec_ram"
+          }
+        },
+        {
+          "scheduled_s": 44,
+          "input_s": 44.00164056599999,
+          "output_s": 44.00169087199998,
+          "latency_ms": 0.050305999991451245,
+          "tester": "how much RAM?",
+          "alex": "didnt you just ask that?",
+          "state": {
+            "facts": {
+              "product": "core"
+            },
+            "awaiting": null,
+            "turn": 4,
+            "repeat_count": 3,
+            "last_message": "how much ram",
+            "last_rule": "repetition"
+          }
+        },
+        {
+          "scheduled_s": 56,
+          "input_s": 56.002296583999964,
+          "output_s": 56.00236183199996,
+          "latency_ms": 0.06524799999851894,
+          "tester": "how much RAM?",
+          "alex": "seriously?",
+          "state": {
+            "facts": {
+              "product": "core"
+            },
+            "awaiting": null,
+            "turn": 5,
+            "repeat_count": 4,
+            "last_message": "how much ram",
+            "last_rule": "repetition"
+          }
+        },
+        {
+          "scheduled_s": 68,
+          "input_s": 68.00170360199996,
+          "output_s": 68.00175643199998,
+          "latency_ms": 0.05283000001554683,
+          "tester": "how much RAM?",
+          "alex": "leaving it there",
+          "state": {
+            "facts": {
+              "product": "core"
+            },
+            "awaiting": null,
+            "turn": 6,
+            "repeat_count": 5,
+            "last_message": "how much ram",
+            "last_rule": "repetition"
+          }
+        },
+        {
+          "scheduled_s": 80,
+          "input_s": 80.00206719799996,
+          "output_s": 80.00240315399998,
+          "latency_ms": 0.3359560000149031,
+          "tester": "how much RAM?",
+          "alex": "",
+          "state": {
+            "facts": {
+              "product": "core"
+            },
+            "awaiting": null,
+            "turn": 7,
+            "repeat_count": 6,
+            "last_message": "how much ram",
+            "last_rule": "repetition"
+          }
+        },
+        {
+          "scheduled_s": 92,
+          "input_s": 92.00188225699998,
+          "output_s": 92.00196243799996,
+          "latency_ms": 0.0801809999870784,
+          "tester": "how much RAM?",
+          "alex": "",
+          "state": {
+            "facts": {
+              "product": "core"
+            },
+            "awaiting": null,
+            "turn": 8,
+            "repeat_count": 7,
+            "last_message": "how much ram",
+            "last_rule": "repetition"
+          }
+        },
+        {
+          "scheduled_s": 104,
+          "input_s": 104.00414150699999,
+          "output_s": 104.00428285999999,
+          "latency_ms": 0.14135300000361894,
+          "tester": "thanks",
+          "alex": "no problem",
+          "state": {
+            "facts": {
+              "product": "core"
+            },
+            "awaiting": null,
+            "turn": 9,
+            "repeat_count": 1,
+            "last_message": "thanks",
+            "last_rule": "thanks"
+          }
+        },
+        {
+          "scheduled_s": 116,
+          "input_s": 116.00184649099998,
+          "output_s": 116.00189979099997,
+          "latency_ms": 0.05329999999048596,
+          "tester": "7*8",
+          "alex": "56",
+          "state": {
+            "facts": {
+              "product": "core"
+            },
+            "awaiting": null,
+            "turn": 10,
+            "repeat_count": 1,
+            "last_message": "7*8",
+            "last_rule": "arithmetic"
+          }
+        },
+        {
+          "scheduled_s": 128,
+          "input_s": 128.00144543,
+          "output_s": 128.001481404,
+          "latency_ms": 0.0359740000135389,
+          "tester": "2/0",
+          "alex": "cant divide by zero",
+          "state": {
+            "facts": {
+              "product": "core"
+            },
+            "awaiting": null,
+            "turn": 11,
+            "repeat_count": 1,
+            "last_message": "2/0",
+            "last_rule": "arithmetic"
+          }
+        },
+        {
+          "scheduled_s": 141,
+          "input_s": 141.001946676,
+          "output_s": 141.00199762299997,
+          "latency_ms": 0.05094699997698626,
+          "tester": "asdfghjkl",
+          "alex": "?",
+          "state": {
+            "facts": {
+              "product": "core"
+            },
+            "awaiting": null,
+            "turn": 12,
+            "repeat_count": 1,
+            "last_message": "asdfghjkl",
+            "last_rule": "gibberish"
+          }
+        },
+        {
+          "scheduled_s": 156,
+          "input_s": 156.001402709,
+          "output_s": 156.001458012,
+          "latency_ms": 0.05530300001055366,
+          "tester": "👍",
+          "alex": "alright",
+          "state": {
+            "facts": {
+              "product": "core"
+            },
+            "awaiting": null,
+            "turn": 13,
+            "repeat_count": 1,
+            "last_message": "👍",
+            "last_rule": "emoji"
+          }
+        },
+        {
+          "scheduled_s": 173,
+          "input_s": 173.00159671899996,
+          "output_s": 173.00166826699996,
+          "latency_ms": 0.07154799999398165,
+          "tester": "delivery?",
+          "alex": "around 3-5 working days",
+          "state": {
+            "facts": {
+              "product": "core"
+            },
+            "awaiting": null,
+            "turn": 14,
+            "repeat_count": 1,
+            "last_message": "delivery",
+            "last_rule": "delivery"
+          }
+        }
+      ]
+    }
+  ]
+}

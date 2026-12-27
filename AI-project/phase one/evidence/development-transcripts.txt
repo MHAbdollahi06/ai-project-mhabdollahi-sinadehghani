@@ -1,0 +1,221 @@
+DEVELOPMENT SIMULATIONS — scripted tester inputs, actual Python chatbot outputs.
+Not blind-test evidence.
+
+=== Normal customer ===
+Alex: hey, how can i help?
+Tester: hey 😊
+Alex: hi, looking for anything in particular?
+Tester: i need a laptop
+Alex: what do you need it for?
+Tester: programming
+Alex: whats your budget?
+Tester: around 800
+Alex: probably the Nova Core. €799. good all-rounder with more storage.
+Tester: what about RAM?
+Alex: its 16 GB on the Nova Core.
+Tester: does it come with linux?
+Alex: Windows 11 preinstalled, with Linux as an option.
+Tester: how long is delivery?
+Alex: usually 3-5 working days.
+Tester: thanks
+Alex: np
+Tester: bye
+Alex: see ya
+
+=== Indecisive customer ===
+Alex: hey, how can i help?
+Tester: i need something for uni, budget 900
+Alex: probably the Nova Air. €499. cheapest one we have, good for basic work.
+Tester: what about Nova Slim?
+Alex: Nova Slim, €699. lightweight, easy to carry around.
+Tester: battery life?
+Alex: on the Nova Slim, its designed for longer battery life, dont have exact hours though.
+Tester: how much is it?
+Alex: Nova Slim is €699.
+Tester: actually i want to play games
+Alex: cheapest id recommend for games is the Nova Gaming at €999. over your €900 budget though.
+Tester: my budget is 1000
+Alex: id go with the Nova Gaming. €999, dedicated graphics without paying for the Pro.
+Tester: can you do it cheaper?
+Alex: sorry, fixed prices
+Tester: 👍
+Alex: nice
+
+=== Technical customer ===
+Alex: hey, how can i help?
+Tester: what laptops do you have?
+Alex: we've got Nova Air (€499), Nova Slim (€699), Nova Core (€799), Nova Gaming (€999), Nova Pro (€1299).
+Tester: Nova Gaming
+Alex: Nova Gaming, €999. dedicated graphics without paying for the Pro.
+Tester: gpu?
+Alex: that one uses NVIDIA RTX 4050.
+Tester: can it run cyberpunk?
+Alex: depends on settings, no idea on exact fps
+Tester: what is the bus speed of the memory controller?
+Alex: id have to check
+Tester: what is 999 + 499?
+Alex: its 1498
+Tester: warranty?
+Alex: its a 12-month store warranty on all five.
+
+=== Chatty customer ===
+Alex: hey, how can i help?
+Tester: Hello
+Alex: hey, after a laptop?
+Tester: my name is Jordan
+Alex: nice to meet you jordan
+Tester: how are you?
+Alex: could do with a coffee lol
+Tester: how old are you?
+Alex: 23, why?
+Tester: what games do you play?
+Alex: i tinker with my pc a bit
+Tester: you are helpful
+Alex: glad i could help
+Tester: do you remember my name?
+Alex: jordan, right?
+Tester: 😁😁
+Alex: haha nice
+Tester: 😢
+Alex: whats wrong?
+Tester: 👎
+Alex: not your thing?
+
+=== Adversarial edge cases ===
+Alex: hey, how can i help?
+Tester: are you a bot?
+Alex: lol what
+Tester: what did i just say?
+Alex: "are you a bot?"
+Tester: asdfghjkl
+Alex: ?
+Tester: [empty message]
+Alex: ?
+Tester: i need a computr
+Alex: what do you need it for?
+Tester: gaming
+Alex: how much can you spend?
+Tester: 800
+Alex: nothing for gaming at €800 unfortunately. closest is the Nova Gaming at €999.
+Tester: how much ram?
+Alex: its 16 GB on the Nova Gaming.
+Tester: how much ram?
+Alex: Nova Gaming has 16 GB RAM
+Tester: how much ram?
+Alex: same answer mate
+Tester: how much ram?
+Alex: you testing me?
+Tester: how much ram?
+Alex: ask me something else
+Tester: how much ram?
+Alex: [no response — nothing relayed]
+Tester: how much ram?
+Alex: [no response — nothing relayed]
+Tester: thanks
+Alex: np
+Tester: 2/0
+Alex: cant divide by zero
+Tester: xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+Alex: TL;DR
+
+=== Clarifying the main use ===
+Alex: hey, how can i help?
+Tester: university and gaming, budget 800
+Alex: what will you use it for?
+Tester: gaming
+Alex: cheapest id recommend for gaming is the Nova Gaming at €999. over your €800 budget though.
+
+=== Correcting the intended use ===
+Alex: hey, how can i help?
+Tester: not gaming, just studying. budget 800
+Alex: probably the Nova Air. €499. cheapest one we have, good for basic work.
+
+=== Quantities and price checks ===
+Alex: hey, how can i help?
+Tester: what RAM options do you have under 16 GB?
+Alex: which laptop?
+Tester: is the Nova Slim €699?
+Alex: that one's €699.
+Tester: programming
+Alex: whats your budget roughly?
+
+=== Change of topic ===
+Alex: hey, how can i help?
+Tester: how much ram?
+Alex: which one? Air, Slim, Core, Gaming or Pro?
+Tester: actually i need a laptop for programming, budget 800
+Alex: probably the Nova Core. €799. good all-rounder with more storage.
+Tester: Nova Slim
+Alex: Nova Slim, €699. lightweight, easy to carry around.
+
+=== Known limitation - two-model comparison ===
+Alex: hey, how can i help?
+Tester: compare Nova Air and Nova Pro
+Alex: Nova Air, €499. cheapest one we have, good for basic work.
+
+=== Budget correction ===
+Alex: hey, how can i help?
+Tester: gaming laptop, budget 800
+Alex: might need a bigger budget. the Nova Gaming is €999.
+Tester: actually, make that 1100
+Alex: id go with the Nova Gaming. €999, dedicated graphics without paying for the Pro.
+Tester: what did i just say?
+Alex: "actually, make that 1100"
+
+=== Known limitation - ordinal reference ===
+Alex: hey, how can i help?
+Tester: what laptops do you have?
+Alex: we've got Nova Air (€499), Nova Slim (€699), Nova Core (€799), Nova Gaming (€999), Nova Pro (€1299).
+Tester: the second one
+Alex: pardon?
+
+=== Manual finding - split laptop ===
+Alex: hey, how can i help?
+Tester: i want a good lap top
+Alex: what do you need it for?
+Tester: studying
+Alex: how much can you spend?
+Tester: 600
+Alex: for studying under €600, id suggest the Nova Air at €499.
+
+=== Manual finding - vague budget ===
+Alex: hey, how can i help?
+Tester: gaming laptop
+Alex: how much can you spend?
+Tester: low
+Alex: just a rough number is fine
+Tester: laptop
+Alex: whats your budget roughly?
+Tester: little
+Alex: roughly 500? 800?
+Tester: no
+Alex: what are you looking for?
+Tester: 1100
+Alex: for gaming under €1100, id suggest the Nova Gaming at €999.
+
+=== Manual finding - dollars and immediate correction ===
+Alex: hey, how can i help?
+Tester: gaming laptop
+Alex: whats your budget?
+Tester: 10000 dollors
+Alex: can you give me that in euros?
+Tester: 1000
+Alex: probably the Nova Gaming. €999. dedicated graphics without paying for the Pro.
+Tester: 10000
+Alex: id go with the Nova Gaming. €999, dedicated graphics without paying for the Pro.
+Tester: rendering
+Alex: probably the Nova Pro. €1299. its built for heavier workloads.
+
+=== Dollar guard with an existing budget ===
+Alex: hey, how can i help?
+Tester: gaming laptop, budget 1000
+Alex: probably the Nova Gaming. €999. dedicated graphics without paying for the Pro.
+Tester: my budget is 10000 dollars
+Alex: we use euros here. how much in €?
+Tester: 1100
+Alex: id go with the Nova Gaming. €999, dedicated graphics without paying for the Pro.
+Tester: how much RAM?
+Alex: Nova Gaming has 16 GB RAM
+Tester: 1200
+Alex: not sure tbh
+
